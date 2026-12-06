@@ -6,7 +6,7 @@
     "dev": "next dev",
     "dev:mock": "COMMERCE_PROVIDER=mock next dev",
     "dev:shopify": "COMMERCE_PROVIDER=shopify next dev",
-    "build": "next build --webpack",
+    "build":  "next build",
     "build:mock": "COMMERCE_PROVIDER=mock next build",
     "build:shopify": "COMMERCE_PROVIDER=shopify next build",
     "start": "next start",
